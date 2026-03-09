@@ -26,7 +26,10 @@ export function About() {
   };
 
   return (
-    <section className="relative w-full h-full py-20 lg:py-32 px-6 lg:px-12 max-w-7xl mx-auto flex flex-col items-start justify-center bg-bg-light dark:bg-bg-dark transition-colors duration-300">
+    <section
+      id="about"
+      className="relative w-full h-full py-20 lg:py-32 px-6 lg:px-12 max-w-7xl mx-auto flex flex-col items-start justify-center bg-bg-light dark:bg-bg-dark transition-colors duration-300"
+    >
       <motion.div
         variants={containerVariants}
         initial="hidden"

@@ -66,6 +66,7 @@
   /* Shadcn UI Light Theme Mappings */
   --background: var(--brand-bg-light);
   --foreground: var(--brand-bg-dark);
+  --chat: var(--brand-chat);
 
   --card: #ffffff;
   --card-foreground: var(--brand-bg-dark);
@@ -112,6 +113,7 @@
   /* Shadcn UI Dark Theme Mappings */
   --background: var(--brand-bg-dark);
   --foreground: var(--brand-bg-light);
+  --chat: var(--brand-chat);
 
   --card: var(--brand-surface-dark);
   --card-foreground: var(--brand-bg-light);

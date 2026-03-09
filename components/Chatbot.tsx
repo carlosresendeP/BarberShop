@@ -1,7 +1,7 @@
 // components/chatbot/Chatbot.tsx
 "use client";
 
-import  { useState, useRef, useEffect, FormEvent } from "react";
+import { useState, useRef, useEffect, FormEvent } from "react";
 import { sendMessageToN8n } from "@/services/chatbot.service";
 
 // Importa os componentes do Shadcn UI
@@ -116,7 +116,6 @@ export function Chatbot() {
           )}
         </Button>
       )}
-
 
       {/* Chat */}
       {showChat && (

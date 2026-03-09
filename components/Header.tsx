@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Scissors, ChevronDown, Menu } from "lucide-react";
+import { Scissors, Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Header() {
@@ -30,7 +30,9 @@ export function Header() {
                 id="curve"
               />
               <text className="text-[9px] uppercase font-bold tracking-[3px] fill-gray-400 group-hover:fill-brand-primary transition-colors duration-500">
-                <textPath href="#curve">Barber Shop • Melhor Para Você •</textPath>
+                <textPath href="#curve">
+                  Barber Shop • Melhor Para Você •
+                </textPath>
               </text>
             </svg>
           </div>
@@ -39,40 +41,43 @@ export function Header() {
         <div className="hidden md:flex items-center gap-8 text-xs uppercase tracking-widest font-semibold text-gray-300">
           <Link
             href="#about"
-            className="hover:text-brand-primary hover:scale-105 transition-all"
+            className="hover:text-primary hover:scale-105 transition-all"
           >
             Sobre Nós
           </Link>
           <Link
             href="#services"
-            className="flex items-center gap-1 hover:text-brand-primary hover:scale-105 transition-all"
+            className="flex items-center gap-1 hover:text-primary hover:scale-105 transition-all"
           >
-            Serviços <ChevronDown className="w-4 h-4" />
+            Serviços
           </Link>
           <Link
-            href="#barbers"
-            className="hover:text-brand-primary hover:scale-105 transition-all"
+            href="#gallery"
+            className="hover:text-primary hover:scale-105 transition-all"
           >
-            Barbeiros
+            Galeria
           </Link>
           <Link
-            href="#packages"
-            className="hover:text-brand-primary hover:scale-105 transition-all"
+            href="#reviews"
+            className="hover:text-primary hover:scale-105 transition-all"
           >
-            Pacotes
+            Avaliações
           </Link>
           <Link
             href="#contact"
-            className="hover:text-brand-primary hover:scale-105 transition-all"
+            className="hover:text-primary hover:scale-105 transition-all"
           >
             Contato
           </Link>
         </div>
 
         <div className="hidden md:block">
-          <Button className="bg-brand-primary hover:bg-brand-primary/90 hover:scale-105 active:scale-95 text-white text-xs font-bold uppercase tracking-widest px-6 py-6 rounded-none transition-all duration-300 shadow-lg hover:shadow-brand-primary/30">
-            Ver Serviços
-          </Button>
+          <Link href="#services">
+            <Button className="bg-transparent hover:scale-105 hover:bg-primary/50 active:scale-95 text-white text-xs font-bold 
+            uppercase tracking-widest px-6 py-6 rounded-none transition-all duration-300 shadow-lg hover:shadow-brand-primary/30">
+              Ver Serviços
+            </Button>
+          </Link>
         </div>
 
         <button

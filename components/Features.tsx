@@ -26,7 +26,10 @@ export function Features() {
   };
 
   return (
-    <section className="py-24 px-4 md:px-8 lg:px-12 max-w-7xl mx-auto bg-bg-light dark:bg-bg-dark transition-colors duration-300">
+    <section
+      id="features"
+      className="py-24 px-4 md:px-8 lg:px-12 max-w-7xl mx-auto bg-bg-light dark:bg-bg-dark transition-colors duration-300"
+    >
       <motion.div
         variants={containerVariants}
         initial="hidden"

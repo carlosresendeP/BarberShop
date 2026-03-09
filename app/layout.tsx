@@ -24,7 +24,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="pt-BR" className="scroll-smooth">
       <body
         className={`${playfairDisplay.variable} ${openSans.variable} antialiased font-sans`}
       >

@@ -27,7 +27,7 @@ export function Hero() {
             sizes="100vw"
           />
           {/* Improved Gradient Overlay for Text Readability */}
-          <div className="absolute inset-0 bg-gradient-to-r from-gray-900 via-gray-900/80 to-transparent z-10" />
+          <div className="absolute inset-0 bg-linear-to-r from-gray-900 via-gray-900/80 to-transparent z-10" />
           <div className="absolute inset-0 bg-black/40 z-0" />
         </motion.div>
 
@@ -62,7 +62,7 @@ export function Hero() {
                   <Twitter className="w-5 h-5" />
                 </Link>
 
-                <div className="h-12 w-[1px] bg-gray-700 mx-auto mt-2" />
+                <div className="h-12 w-px bg-gray-700 mx-auto mt-2" />
               </motion.div>
 
               <div className="flex flex-col justify-center max-w-xl text-left">
@@ -73,7 +73,7 @@ export function Hero() {
                   className="text-brand-tertiary text-xs md:text-sm font-bold tracking-[0.2em] uppercase mb-4 block"
                 >
                   Aperfeiçoamento {" "}
-                  <span className="text-gray-300 font-normal">
+                  <span className="text-primary font-normal">
                     Para o Homen Moderno
                   </span>
                 </motion.span>
@@ -85,7 +85,7 @@ export function Hero() {
                   className="font-display text-5xl md:text-7xl lg:text-8xl text-white font-medium leading-[0.9] mb-6 drop-shadow-lg"
                 >
                   Barber <br />{" "}
-                  <span className="italic font-normal text-gray-200">Shop</span>
+                  <span className="italic font-normal text-primary">Shop</span>
                 </motion.h1>
 
                 <motion.p
@@ -103,7 +103,7 @@ export function Hero() {
                   transition={{ duration: 0.8, delay: 1 }}
                   className="flex items-center gap-4"
                 >
-                  <Button className="group bg-brand-cta hover:bg-brand-cta/90 hover:scale-105 active:scale-95 text-white text-xs font-bold uppercase tracking-widest px-8 py-7 rounded-none flex items-center gap-2 transition-all duration-300 shadow-xl hover:shadow-brand-cta/40">
+                  <Button className="group bg-transparent hover:bg-primary/50 hover:scale-105 active:scale-95 text-white text-xs font-bold uppercase tracking-widest px-8 py-7 rounded-none flex items-center gap-2 transition-all duration-300 shadow-xl hover:shadow-brand-cta/40">
                     Agende um Horário
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 group-hover:scale-110 transition-transform" />
                   </Button>
